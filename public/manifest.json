@@ -1,0 +1,22 @@
+
+{
+  "short_name": "BTQA Quick",
+  "name": "Buy Trade Quick Anywhere",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3059/3059997.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3059/3059997.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#16a34a",
+  "background_color": "#f7f7f7",
+  "orientation": "portrait"
+}

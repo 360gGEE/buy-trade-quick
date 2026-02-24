@@ -1,0 +1,9 @@
+{
+  "name": "Buy Trade Quick Anywhere",
+  "description": "A comprehensive Nigerian marketplace for gadgets, electronics, properties, jobs, and services. Features advanced AI capabilities including voice assistance, image analysis, AI-powered image editing, and video generation for products.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
